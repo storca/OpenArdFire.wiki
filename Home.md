@@ -17,16 +17,16 @@ OpenArdFire is currently under developpement, a developpement version has not be
 
 * Features ?
 
-In implementation
+  * In implementation
 
-  * Time-based shows using DS3231 RTC
-  * Remote cue testing & triggering
-  * Multiple securities (software & hardware)
-  * Extensible firing system
-  * Show data persistence over shutdowns (via EEPROM)
+    * Time-based shows using DS3231 RTC
+    * Remote cue testing & triggering
+    * Multiple securities (software & hardware)
+    * Extensible firing system
+    * Show data persistence over shutdowns (via EEPROM)
 
-Will be implemented in the future
+  * Will be implemented in the future
 
-  * RFID authentication
-  * LCD screen
-  * Time sync with Android device via NFC
+    * RFID authentication
+    * LCD screen
+    * Time sync with Android device via NFC
