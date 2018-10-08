@@ -8,6 +8,8 @@ The firing system is composed of three different entities :
 
 ***
 
+## Short description
+
    * The transmitter
 
 It's connected to the PC and transmit data to the receiver(s) ; it's using 433MHz long-range radio modems that are able to transmit and receive data up to 2km. The transmitter has the address _0_ on the network.
@@ -19,5 +21,20 @@ It's connected to the transmitter and to the firing module. It uses two differen
    * The firing module
 
 It's connected to the receiver on a 2.4GHz network. It's network id is selected via a dip-switch, it's address in the network is selected by another dip-switch. The firing module has a RTC module in it which gives it the actual time.
+
+***
+
+## What libraries are used in what ?
+
+### Firing Module
+Main library is FiringModule.h that implements
+   * Radio.h -> library used to communicate with NRF24L01
+   * Show.h -> library used to set, save and fire shows
+   * Cues.h -> library used by Show.h and Tester.h to manage Cue timing
+   * Tester.h -> handles single or multiple cue testing
+   * Message.h -> protocol used for 2.4GHz
+   * Errorcodes.h -> reference for error codes
+
+_You can find further details by building the docs_
 
 _More to come here, it's just a draft_
