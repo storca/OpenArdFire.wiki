@@ -9,7 +9,7 @@
 
 * What is OpenArdFire ?
 
-OpenArdFire is (will be) a complete open-source firing system that comes with a software (not posted yet on github).
+OpenArdFire is (will be) a complete open-source arduino-based firing system that comes with a software (not posted yet on github).
 
 * What is the current developpement status ?
 
