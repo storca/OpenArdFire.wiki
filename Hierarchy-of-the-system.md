@@ -20,13 +20,14 @@ It's connected to the transmitter and to the firing module. It uses two differen
 
    * The firing module
 
-It's connected to the receiver on a 2.4GHz network. It's network id is selected via a dip-switch, it's address in the network is selected by another dip-switch. The firing module has a RTC module in it which gives it the actual time.
+It's connected to the receiver on a 2.4GHz network. It's network id (to which receiver it communicates with) is selected via a dip-switch, it's address in the network of the receiver is selected by another dip-switch. The firing module has a RTC module in it which gives it the actual time.
 
 ***
 
 ## What libraries are used in what ?
 
 ### Firing Module
+_Note: software has been restructured in module-parent-class branch_
 Main library is FiringModule.h that implements
    * Radio.h -> library used to communicate with NRF24L01
    * Show.h -> library used to set, save and fire shows
