@@ -27,7 +27,9 @@ It's connected to the receiver on a 2.4GHz network. It's network id (to which re
 ## What libraries are used in what ?
 
 ### Firing Module
+
 _Note: software has been restructured in module-parent-class branch_
+
 Main library is FiringModule.h that implements
    * Radio.h -> library used to communicate with NRF24L01
    * Show.h -> library used to set, save and fire shows
